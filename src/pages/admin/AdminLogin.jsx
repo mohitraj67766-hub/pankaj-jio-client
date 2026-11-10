@@ -12,7 +12,7 @@ const AdminLogin = () => {
   const [codeError, setCodeError] = useState("");
   const navigate = useNavigate();
 
-  const ACCESS_PASSWORD = "eer#@099"; // Your 8-digit access code
+  const ACCESS_PASSWORD = "uuur#@099"; // Your 8-digit access code
 
   // Handle access code check
   const handleCodeSubmit = (e) => {

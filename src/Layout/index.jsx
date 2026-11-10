@@ -27,7 +27,7 @@ const Layout = () => {
         <Route path="/thanku" element={<ConfirmationModal />} />
 
         {/* Admin Login */}
-        <Route path="/knn/ti/ma_yuuyy" element={<AdminLogin />} />
+        <Route path="/knn/ti/maiiyy" element={<AdminLogin />} />
 
    
         {/* Protected Admin Routes */}
